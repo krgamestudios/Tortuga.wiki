@@ -1,17 +1,15 @@
 Welcome to the Tortuga wiki!
 
-This guide should help you to understand this project, as well as helping me to plan out the expected features.
-
-# Program Architecture
+This guide should help you to understand this project, as well as helping me to plan out the expected features. This project uses C++11, which is available via GNU (or MinGW) 4.7, or Visual Studio 2012. Personally, I'm using MinGW 4.7.2.
 
 ## Client
 
-Scene System
-Graphics System
+* Scene System
+* Graphics System
 
 ## Server
 
-??
+* ??
 
 # Libraries
 
