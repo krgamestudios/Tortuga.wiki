@@ -12,7 +12,7 @@ This guide should help you to understand this project, as well as helping me to 
 
 * (WIP)
 
-# Libraries
+## Libraries
 
 * [SDL](http://www.libsdl.org/) - Simple DirectMedia Layer API
 * [SDL_net](http://www.libsdl.org/projects/SDL_net/) - Source included in this project under libs/SDL_net
