@@ -5,11 +5,12 @@ This guide should help you to understand this project, as well as helping me to 
 ## Client
 
 * [Scene System](wiki/Scene-System)
-* Graphics System
+* [Graphics System](wiki/Graphics-System)
+* Player System (WIP)
 
 ## Server
 
-* ??
+* (WIP)
 
 # Libraries
 
