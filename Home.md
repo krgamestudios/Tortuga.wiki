@@ -8,7 +8,7 @@ This guide should help you to understand this project, as well as helping me to 
 
 ## The Client
 
-* [Scene System](wiki/Scene-System)
+* [Scene Framework](wiki/Scene-Framework)
 * [Graphics System](wiki/Graphics-System)
 * Player System (WIP)
 
