@@ -9,7 +9,7 @@ This guide should help you to understand this project, as well as helping me to 
 ## The Client
 
 * [Scene Framework](wiki/Scene-Framework)
-* [Graphics System](wiki/Graphics-System)
+* [Graphics](wiki/Graphics)
 * Player System (WIP)
 
 ## The Server
