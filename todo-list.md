@@ -8,3 +8,4 @@
 * zero the packet data?
 * Update the networking outline
 * I should really use "index" instead of "ID" for naming things
+* What if a bounding box could have a vector added to it?

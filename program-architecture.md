@@ -74,6 +74,8 @@ All entities on the server have a unique, unsigned index.
 * client index
 * channel
 * address
+* last contact time
+* ping count (number of times this client has been pinged, disconnect if it's too high)
 * player index
 
 #### Player Information

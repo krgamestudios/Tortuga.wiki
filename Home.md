@@ -25,7 +25,7 @@ If this wiki is missing something, it means I haven't gotten to it yet.
 	* NPCs
 * Technical Information
 	* [Program Architecture](wiki/program-architecture)
-	* server & client communication protocol
+	* [Networking Protocol](wiki/networking-protocol)
 	* modding outline
 * [Notes](wiki/notes) & [Scraps](wiki/scrapped-gdd)
 * [Todo List](wiki/todo-list)
