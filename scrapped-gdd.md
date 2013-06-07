@@ -1,29 +1,8 @@
+This is the old scrapped GDD, which I'm using as a basis for the wiki. This has a lot of rough ideas, and that's about it.
+
 Tortuga
 Game Concept Document
 By Kayne Ruse
-
-TOC:
-Introduction to the project
-Outline of the game & project
-Story
-	Game Backdrop & Aesthetics
-	Back Story
-		creation legend
-		Warring pirates
-	Game World
-Gameplay
-	login, logout & server persistence
-	movement through the game world
-	combat
-	items
-	equipment
-	exploration
-	economy
-	NPCs
-Technical Information
-	server & client communication protocol
-	modding outline
-Notes & Scraps
 
 Outline
 Tortuga is a 3/4 top down multiplayer RPG set in a large archipelago occupied by warring pirate clans. The emphasis of this game is on multiplayer competition, exploration in an open world, and solo adventuring. The game runs on a Minecraft like server system with a goal of about 50-100 players on a single server. The player characters are tied to the server where they are created, and are susceptible to permadeath: deletion of a character upon death. The servers are designed to allow a large amount of modification by the hosts.

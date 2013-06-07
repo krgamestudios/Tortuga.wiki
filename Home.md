@@ -1,23 +1,33 @@
 Welcome to the Tortuga wiki!
 
-This guide should help you to understand this project, as well as helping me to plan out the expected features.
+This guide should help you to understand this project, as well as helping me to plan out the expected features. This project uses C++11, which is available via GNU (or MinGW) 4.7, or Visual Studio 2012.
 
-## General
+If this wiki is missing something, it means I haven't gotten to it yet.
 
-* This project uses C++11, which is available via GNU (or MinGW) 4.7, or Visual Studio 2012.
-* (WIP)
+## Table of Contents
 
-## The Game
-
-* (WIP)
-
-## The Client
-
-* (WIP)
-
-## The Server
-
-* (WIP)
+* Project Introduction
+* Story
+	* Game Backdrop & Aesthetics
+	* Back Story
+		* Creation Myth
+		* The Warring Pirate Clans
+	* Game World
+		* Islands of Tortuga
+* Gameplay
+	* login, logout & server persistence
+	* movement through the game world
+	* combat
+	* items
+	* equipment
+	* exploration
+	* economy
+	* NPCs
+* Technical Information
+	* server & client communication protocol
+	* modding outline
+* [Notes](wiki/notes) & [Scraps](wiki/scrapped-gdd)
+* [Todo List](wiki/todo-list)
 
 ## Libraries
 
@@ -25,7 +35,7 @@ This guide should help you to understand this project, as well as helping me to 
 * [SDL_net](http://www.libsdl.org/projects/SDL_net/)
 * [Codebase](https://github.com/Ratstail91/Codebase/wiki)
 
-# Copyright
+## Copyright
 
 Tortuga is released under the [zlib license](http://en.wikipedia.org/wiki/Zlib_License).  
 
