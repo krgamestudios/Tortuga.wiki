@@ -122,7 +122,7 @@ The client needs to handle the following content.
 
 * SplashScreen: start of the program
 * MainMenu: program hub
-* Options: configuration saved on exit
+* OptionScreen: configuration saved on exit
 * Lobby: find available servers
 	* ping the network
 	* phone home
