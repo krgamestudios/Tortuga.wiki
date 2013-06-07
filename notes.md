@@ -12,44 +12,7 @@ Should the server program have a UI? Or at least allow some sort of input at the
 
 This is what a vanilla server needs to handle
 
-* server name
-* player cap
-* maintaining the client list
-* persistent player data
-
-#### Game Resources
-
-* resource distribution
-* map data
-* scripts
-* tilesets
-* sprites
-* sound effects
-* music
-
-#### World Maps
-
-* each game map is paged, giving free movement
-* overworld (world backbone)
-* dungeons (instanced?)
-* player owned pirate ships
-* other possible accessible locations
-* collidable flags
-
-#### Game Events
-
-* Misc events
-* Player combat is instanced, but players can drop in/out from the map
-
-#### Active Entities
-
-all entities have a unique, unsigned index
-
-* players
-* pirate ships
-* monster intelligence
-* loot drops
-* combat instances
+...
 
 #### Player Information:
 
