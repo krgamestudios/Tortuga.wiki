@@ -1,4 +1,7 @@
-## Server Requirements
+An unmodified client must be able to connect to any server, be it vanilla, custom or modded.
+
+-------------------------
+### Server Requirements
 
 The server needs to handle the following content.
 
@@ -8,14 +11,12 @@ The server needs to handle the following content.
 * logon/logoff protocol
 * maintaining the client list (dropouts)
 * persistent player data
-* lua scripting engine
 
 #### Game Resource Distribution
 
 If the client lacks a resource, the server needs to transmit that resource to the client.
 
 * map data
-* scripts
 * tilesets
 * sprites
 * sound effects
@@ -23,13 +24,13 @@ If the client lacks a resource, the server needs to transmit that resource to th
 
 #### World Maps
 
-The world map for a server can have any of these features. See [maps](wiki/maps).
+The maps on a server are called rooms. For the data format, See [maps](wiki/maps).
 
 * overworld, connecting different locations
 * dungeons, possibly instanced
 * player owned pirate ships, which in turn can travel around the sea
-* any numer of possible maps running at the same time
-* collision detection in each map
+* any numer of possible rooms running at the same time
+* collision detection in each room
 
 #### Game Events
 
@@ -46,13 +47,69 @@ All entities on the server have a unique, unsigned index.
 
 * players
 * monsters
+* combat instances
 * pirate ships
 * loot drops
 
-## Server Architecture
+-------------------------
+### Server Architecture
 
 * server metadata
-* map list
-* entity list
+	* name
+	* version
+		* distribution (official vs custom/name of the owner)
+		* major.minor.patch
+		* available map packs, resources, etc.
+	* player count
+	* maximum player count
+* global client list
+* global player list
+* global room list
+* global combat list
 
-* client list
+#### Client Information
+
+* client index
+* channel
+* address
+* player index
+
+#### Player Information
+
+* player index
+* username
+* avatar index
+* current location
+* inventory list
+* equipment list
+* friends list
+
+#### Room Information
+
+* room index
+* map data
+* player list
+* monster list
+* combat list
+
+#### Combat Information
+
+* combat index
+* player list
+* monster list
+* origin room
+
+-------------------------
+### Client Requirements
+
+The client needs to handle the following content.
+
+* user settings
+* logon/logoff protocol
+* resource downloading/loading
+* user input
+* rendering the resources
+* player index
+* player list
+* monster list
+
