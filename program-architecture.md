@@ -126,7 +126,6 @@ The client needs to handle the following content.
 * Lobby: find available servers
 	* ping the network
 	* phone home
-* InGame: Control
 * InWorld: the player is on the map
 * InCombat: the player is in combat
 
