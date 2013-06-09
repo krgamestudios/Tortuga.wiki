@@ -20,3 +20,13 @@ Should the server program have a UI? Or at least allow some sort of input at the
 #### Equipment
 Equipment should be items, but should the item object be placed in the equipment slot when it's equiped? Or should the slot gain certain traits, and the item is removed from the game?
 
+#### Scratchings
+
+Server Room:
+* constructor
+* destructor
+* roomIndex
+* game map
+* player list
+* monster list
+* combat entrance list
