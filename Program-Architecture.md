@@ -1,4 +1,4 @@
-### Overall Requirements
+## Overall Requirements
 
 An unmodified client must be able to connect to any server, be it vanilla,
 custom or modded.
@@ -11,7 +11,7 @@ If however, the problem is caused by modified software or assets, than it is
 the responsibility of the server operator to resolve the issue.
 
 -------------------------
-### Server Requirements
+## Server Requirements
 
 The server needs to handle the following content.
 
@@ -72,7 +72,7 @@ All entities on the server have a unique, unsigned index.
 * loot drops
 
 -------------------------
-### Server Architecture
+## Server Architecture
 
 #### Modules
 
@@ -126,7 +126,7 @@ too high)
 * monster list
 
 -------------------------
-### Client Requirements
+## Client Requirements
 
 The client needs to handle the following content.
 
@@ -144,7 +144,7 @@ The client needs to handle the following content.
 	* etc.
 
 -------------------------
-### Client Architecture
+## Client Architecture
 
 #### Scenes
 

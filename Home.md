@@ -10,7 +10,7 @@ If this wiki is missing something, it means I haven't gotten to it yet.
 
 * [Project Introduction](wiki/Project-Introduction)
 * Story
-	* Game Backdrop & Aesthetics
+	* Game Backdrop and Aesthetics
 	* Back Story
 		* Creation Myth
 		* The Warring Pirate Clans
@@ -29,7 +29,7 @@ If this wiki is missing something, it means I haven't gotten to it yet.
 	* [Program Architecture](wiki/Program-Architecture)
 	* [Networking Protocol](wiki/Networking-Protocol)
 	* [Map File Format](wiki/Map-File-Format)
-	* modding outline
+	* [Modding Outline](wiki/Modding-Outline)
 * [Notes](wiki/notes) & [Scraps](wiki/Scrapped-GCD)
 * [Todo List](wiki/Todo-List)
 

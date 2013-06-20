@@ -2,7 +2,7 @@ These are the basic networking protocols used by the client and server
 programs.
 This page details the _current_ working version, it omits planned features.
 
-#### Packet Types
+## Packet Types
 
 The declaration of this  list can be found in libs/common/packet_type.hpp.
 
@@ -21,7 +21,8 @@ The declaration of this  list can be found in libs/common/packet_type.hpp.
 11: player move (unused)
 ```
 
-#### Procedures
+-------------------------
+## Procedures
 
 Connecting to and disconnecting from a server:
 
