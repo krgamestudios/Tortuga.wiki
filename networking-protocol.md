@@ -4,8 +4,7 @@ This page details the _current_ working version, it omits planned features.
 
 #### Packet Types
 
-The declaration of this  list can be found in
-[packet_type.hpp](packet_type.hpp).
+The declaration of this  list can be found in libs/common/packet_type.hpp.
 
 ```
  0: none
