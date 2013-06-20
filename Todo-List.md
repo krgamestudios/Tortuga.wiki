@@ -5,5 +5,5 @@
 * design the player system for the new prototype
 * design the map system
 * design a FRIGGIN COLLISION SYSTEM!!
-* clear out the old GDD
+* clear out the old GCD
 * clear out the old notes file

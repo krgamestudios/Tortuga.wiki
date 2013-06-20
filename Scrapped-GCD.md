@@ -1,4 +1,4 @@
-This is the old scrapped GDD, which I'm using as a basis for the wiki. This has a lot of rough ideas, and that's about it.
+This is the old scrapped GCD, which I'm using as a basis for the wiki. This has a lot of rough ideas, and that's about it.
 
 Tortuga
 Game Concept Document
