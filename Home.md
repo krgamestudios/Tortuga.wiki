@@ -8,7 +8,7 @@ If this wiki is missing something, it means I haven't gotten to it yet.
 
 ## Table of Contents
 
-* Project Introduction
+* [Project Introduction](project-introduction)
 * Story
 	* Game Backdrop & Aesthetics
 	* Back Story
@@ -24,10 +24,11 @@ If this wiki is missing something, it means I haven't gotten to it yet.
 	* equipment
 	* exploration
 	* economy
-	* NPCs
+	* non-player characters
 * Technical Information
 	* [Program Architecture](wiki/program-architecture)
 	* [Networking Protocol](wiki/networking-protocol)
+	* [Map File Format](map-file-format)
 	* modding outline
 * [Notes](wiki/notes) & [Scraps](wiki/scrapped-gdd)
 * [Todo List](wiki/todo-list)

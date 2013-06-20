@@ -42,7 +42,7 @@ Resources transmitted include but are not limited to:
 #### World Maps
 
 The maps on a server are called rooms. For the data format, See
-[maps](wiki/maps).
+[map file format](wiki/map-file-format).
 This is an example of the structure that a server's world can have. This isn't
 a requirement, but it can offer the easiest solutions.
 
