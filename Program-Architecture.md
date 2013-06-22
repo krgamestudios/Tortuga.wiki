@@ -1,14 +1,10 @@
 ## Overall Requirements
 
-An unmodified client must be able to connect to any server, be it vanilla,
-custom or modded.
+An unmodified client must be able to connect to any server, be it vanilla, custom or modded.
 A server must allow the client to operate correctly.
 If any information causes issues, it must be resolved.
-If the source of the issue is the vanilla software, than that is the
-developer's responsibility to bring the software into line with the expected
-features.
-If however, the problem is caused by modified software or assets, than it is
-the responsibility of the server operator to resolve the issue.
+If the source of the issue is the vanilla software, than that is the developer's responsibility to bring the software into line with the expected features.
+If however, the problem is caused by modified software or assets, than it is the responsibility of the server operator to resolve the issue.
 
 -------------------------
 ## Server Requirements
@@ -24,8 +20,7 @@ The server needs to handle the following content.
 
 #### Game Resource Distribution
 
-If the client lacks a resource, the server needs to transmit that resource to
-the client upon connection.
+If the client lacks a resource, the server needs to transmit that resource to the client upon connection.
 Resources transmitted include but are not limited to:
 
 * map data
@@ -41,10 +36,8 @@ Resources transmitted include but are not limited to:
 
 #### World Maps
 
-The maps on a server are called rooms. For the data format, See
-[Map File Format](wiki/Map-File-Format).
-This is an example of the structure that a server's world can have. This isn't
-a requirement, but it can offer the easiest solutions.
+The maps on a server are called rooms. For the data format, See [Map File Format](wiki/Map-File-Format).
+This is an example of the structure that a server's world can have. This isn't a requirement, but it can offer the easiest solutions.
 
 * a singular "overworld", connecting different locations
 * dungeons, possibly instanced
