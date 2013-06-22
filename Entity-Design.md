@@ -16,4 +16,4 @@ The entities in the world (including players, NPCs, monsters, trees, interactive
 
 ## Inheritance Tree
 
-![inheritance tree diagram](wiki/images/inheritance-tree.png)
+![inheritance tree diagram](images/inheritance-tree.png)
