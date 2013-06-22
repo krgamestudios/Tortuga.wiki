@@ -26,7 +26,6 @@ If this wiki is missing something, it means I haven't gotten to it yet.
 * Technical Information
 	* [Program Architecture](wiki/Program-Architecture)
 	* [Networking Protocol](wiki/Networking-Protocol)
-	* [Entity Design](wiki/Entity-Design)
 	* [Map File Format](wiki/Map-File-Format)
 	* [Modding Outline](wiki/Modding-Outline)
 * [Notes](wiki/notes) & [Scraps](wiki/Scrapped-GCD)
