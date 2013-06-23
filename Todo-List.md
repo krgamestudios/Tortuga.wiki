@@ -5,3 +5,5 @@
 * design a FRIGGIN COLLISION SYSTEM!!
 * clear out the old GCD
 * clear out the old notes file
+* resource distribution
+* version information

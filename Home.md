@@ -23,10 +23,11 @@ If this wiki is missing something, it means I haven't gotten to it yet.
 	* exploration
 	* economy
 	* non-player characters
+* Map Editor
+	* [Map File Format](wiki/Map-File-Format)
 * Technical Information
 	* [Program Architecture](wiki/Program-Architecture)
 	* [Networking Protocol](wiki/Networking-Protocol)
-	* [Map File Format](wiki/Map-File-Format)
 	* [Modding Outline](wiki/Modding-Outline)
 * [Notes](wiki/notes) & [Scraps](wiki/Scrapped-GCD)
 * [Todo List](wiki/Todo-List)
