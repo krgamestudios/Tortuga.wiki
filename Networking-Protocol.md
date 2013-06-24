@@ -1,4 +1,4 @@
-These are the basic networking protocols used by the client and server programs. This page details the _current_ working version, it omits planned features.
+These are the basic networking protocols used by the client and server programs.
 
 ## Packet Types
 
