@@ -8,7 +8,7 @@
 
 #### Wyatt
 
-* Young shota, about 16, naive
+* Young, about 16, naive
 * Apprentice Mage
 * Working part time as an instructor
 
