@@ -7,11 +7,10 @@ If this wiki is missing something, it means I haven't gotten to it yet.
 ## Table of Contents
 
 * [Project Introduction](wiki/Project-Introduction)
-* Story
+* [Story](wiki/Story)
 	* Game Backdrop and Aesthetics
 	* Back Story
 		* Creation Myth
-		* The Warring Pirate Clans
 	* Game World
 		* Islands of Tortuga
 * Gameplay
