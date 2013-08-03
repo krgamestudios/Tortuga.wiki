@@ -10,7 +10,7 @@ If this wiki is missing something, it means I haven't gotten to it yet.
 * [Story](wiki/Story)
 	* Game Backdrop and Aesthetics
 	* Back Story
-		* Creation Myth
+		* [Creation Myth](wiki-Creation-Myth)
 	* Game World
 		* Islands of Tortuga
 * Gameplay
