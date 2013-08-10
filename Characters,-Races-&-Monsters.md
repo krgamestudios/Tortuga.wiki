@@ -2,7 +2,7 @@
 
 #### Matilda
 
-* Wabbit, 20-something attitude
+* 20-something, attitude
 * Acts mature, worries too much
 * Hates her job
 

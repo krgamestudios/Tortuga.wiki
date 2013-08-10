@@ -6,6 +6,8 @@ If this wiki is missing something, it means I haven't gotten to it yet.
 
 ## Table of Contents
 
+You can see the full list of pages [here](https://github.com/Ratstail91/Tortuga/wiki/_pages).
+
 * [Project Introduction](wiki/Project-Introduction)
 * [Story](wiki/Story)
 	* Game Backdrop and Aesthetics
