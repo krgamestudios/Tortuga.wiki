@@ -14,4 +14,4 @@ Tortuga is a 2D multiplayer JRPG featuring permadeath, with an emphasis on multi
 
 # Contact
 
-You can contact me at kayneruse@gmail.com, or follow me at kr-studio.tumblr.com
+You can contact me at kayneruse@gmail.com, or follow me at http://kr-studios.tumblr.com/
