@@ -1,8 +1,7 @@
 * Early Access
-* Multiplayer / Private Server MMO
-* Stat Heavy JRPG
+* Stat Heavy Multiplayer JRPG
+* Multiplayer Public And Private Servers
 * Procedurally Generated Open World
-* Dungeon Diving
+* Procedurally Generated Dungeons
 * Permadeath
-* Highly Moddable
 * Source Code And Resources Available On Purchase
