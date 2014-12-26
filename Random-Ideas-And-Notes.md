@@ -10,3 +10,5 @@
 * status ailments
 * Magic affected by the environment
 * Lovecraftian horrors as endgame content
+* No heal spells?
+* Semi-permanent player-controlled walls that need a lot of mana to dispell

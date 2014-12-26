@@ -6,12 +6,13 @@ An ellipsis (...) indicates a list of variable parameter types, and T is the typ
 
 ```
 //basic management methods
-Create(...)
-Load(...)
-Save(int uid)
-Unload(int uid)
-Delete(int uid)
-UnloadAll()
+int Create(...)
+int Load(...)
+int Save(int uid)
+void Unload(int uid)
+void Delete(int uid)
+
+void UnloadAll()
 UnloadIf(std::function<bool(std::pair<int, T>)> fn)
 
 //accessors
@@ -23,6 +24,10 @@ std::map<int, T>* GetContainer() //OO Breaker, I couldn't fix this :(
 //database hooks
 sqlite3* SetDatabase(sqlite3* db);
 sqlite3* GetDatabase();
+
+//lua hooks
+lua_State* SetLuaState(lua_State* L);
+lua_State* GetLuaState();
 
 //The constructor & destructor are default, and private
 //The singleton template class is declared friend
