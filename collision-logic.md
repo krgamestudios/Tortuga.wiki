@@ -124,3 +124,7 @@ An unfortunate bug I can already see is that this logic doesn't check corners;
 it might be possible to get stuck on a corner of a wall, but if this becomes an
 issue in my implementation I will update this article with that information,
 and you can promptly ignore it.
+
+## Update
+
+Due to god-knows-what, this theory didn't translate into code, at all. I've since abandoned it.
