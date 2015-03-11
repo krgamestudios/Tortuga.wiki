@@ -2,7 +2,9 @@
 
 # Elevator Pitch
 
-Tortuga is a 2D multiplayer JRPG featuring permadeath, with an emphasis on multiplayer cooperation, exploration and customization. The game runs on customizable public and private servers.
+Tortuga is a 2D multiplayer JRPG featuring permadeath, with an emphasis on
+multiplayer cooperation, exploration and customization. The game runs on
+customizable public and private servers.
 
 # Required Upkeep
 
@@ -14,4 +16,6 @@ Tortuga is a 2D multiplayer JRPG featuring permadeath, with an emphasis on multi
 
 # Contact
 
-You can contact me at kayneruse@gmail.com, or follow me at http://kr-studios.tumblr.com/
+You can contact me at kayneruse@gmail.com, or follow me @KRGameStudios.
+
+You can also follow development or donate at krgamestudios.com
