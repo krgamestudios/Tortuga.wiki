@@ -18,4 +18,4 @@ customizable public and private servers.
 
 You can contact me at kayneruse@gmail.com, or follow me [@KRGameStudios](https://twitter.com/KRGameStudios).
 
-You can also follow development or donate at [krgamestudios.com](https://krgamestudios.com).
+You can also follow development or donate at [krgamestudios.com](http://krgamestudios.com).
